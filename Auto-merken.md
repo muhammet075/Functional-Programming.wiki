@@ -6,4 +6,4 @@ Ik heb eerst alle favoriete auto merken uit de dataset gehaald, daarna heb ik al
 
 Daarna heb ik met een scriptje ervoor gezorgd dat alle merken opgeteld worden dus bijvoorbeeld 3x Mercedes, 2x BMW.
 
-<img src="https://i.ibb.co/hXMh0RW/Schermafbeelding-2021-11-04-om-13-44-33.png" alt="code" width="400px"/>
+<img src="https://i.ibb.co/hXMh0RW/Schermafbeelding-2021-11-04-om-13-44-33.png" alt="code"/>
