@@ -1,0 +1,1 @@
+Welkom bij mijn Wiki voor het vak Functional Programming👋
