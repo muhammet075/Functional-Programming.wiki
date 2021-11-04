@@ -5,3 +5,6 @@
 * [Datums verschonen](https://github.com/muhammet075/Functional-Programming/wiki/Datums-verschonen)
 * [Auto merken](https://github.com/muhammet075/Functional-Programming/wiki/Auto-merken)
 * [API](https://github.com/muhammet075/Functional-Programming/wiki/API)
+
+## Bronnen
+* [Bronnen](https://github.com/muhammet075/Functional-Programming/wiki/Bronnen)
